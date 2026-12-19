@@ -31,11 +31,11 @@ de:
   add_tab: 'fügt Tab ein'   
   admin: 'Administrator' 
   available_tags: 'Verfügbare Tags'
-  available_tags_for: 'Verfügbare Tags für {{name}}'
+  available_tags_for: 'Verfügbare Tags für %{name}'
   body: 'Inhalt'  
   breadcrumb: 'Breadcrumb'
   buttons:
-    create: '{{name}} erstellen'     
+    create: '%{name} erstellen'     
     save_and_continue: 'Speichern und weiterbearbeiten'
     save_changes: 'Änderungen speichern'  
   cancel: 'Abbrechen'
@@ -64,7 +64,7 @@ de:
       allow_password_reset?: 'Passwort zurücksetzbar?'
   content: 'Inhalt'
   content_type: 'Inhalt&#8209;Typ'    
-  creating_status: 'Erzeuge {{model}}&#8230;'
+  creating_status: 'Erzeuge %{model}&#8230;'
   date:
     abbr_day_names:
       - So
@@ -165,7 +165,7 @@ de:
       year: "Jahr"
 
   delete_layout: 'Layout löschen'  
-  delete_pages: 'Lösche {{pages}}'  
+  delete_pages: 'Lösche %{pages}'  
   delete_snippet: 'Snippet löschen'
   delete_user: 'Benutzer löschen'
   description: 'Beschreibung'
@@ -336,16 +336,16 @@ de:
   remove_field: 'Feld löschen'
   remove_layout: 'Layout löschen' 
   remove_page: 'Seite löschen'
-  remove_pages: '{{pages}} löschen' 
+  remove_pages: '%{pages} löschen' 
   remove_snippet: 'Snippet löschen'
   remove_tab: 'Tab löschen'
   remove_user: 'Benutzer löschen'
   required: 'erforderlich'  
   resource_controller:
-    not_found: '{{humanized_model_name}} wurde nicht gefunden.'
-    removed: '{{humanized_model_name}} wurde gelöscht.'  
-    saved: '{{humanized_model_name}} wurde gespeichert.'
-    update_conflict: 'Seit dem letzten Laden wurde {{humanized_model_name}} geändert. Änderungen können nicht ohne Verlust gespeichert werden.' 
+    not_found: '%{humanized_model_name} wurde nicht gefunden.'
+    removed: '%{humanized_model_name} wurde gelöscht.'  
+    saved: '%{humanized_model_name} wurde gespeichert.'
+    update_conflict: 'Seit dem letzten Laden wurde %{humanized_model_name} geändert. Änderungen können nicht ohne Verlust gespeichert werden.' 
     validation_errors: 'Beim Validieren dieses Formulars sind Fehler aufgetreten. Bitte überprüfen Sie die Eingaben und korrigieren Sie die Fehler.'
   reviewed: 'Überprüft'
   roles: 'Rollen'
@@ -378,7 +378,7 @@ de:
     layouts:
       remove_warning: "Sie sind sicher, das folgende Layout <strong class='warning'>dauerhaft entfernen</strong> zu wollen?"
     pages: 
-      remove_warning: "Sie sind sicher, folgende {{pages}} <strong class='warning'>dauerhaft entfernen</strong> zu wollen?"
+      remove_warning: "Sie sind sicher, folgende %{pages} <strong class='warning'>dauerhaft entfernen</strong> zu wollen?"
     snippets:
       remove_warning: "Sind Sie sich sicher, dass Sie das folgende Snippet <strong class='warning'>dauerhaft entfernen</strong> wollen?"
     users: 
