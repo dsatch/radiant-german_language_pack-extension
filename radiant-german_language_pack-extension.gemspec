@@ -1,24 +1,20 @@
-# -*- encoding: utf-8 -*-
+require_relative "lib/radiant-german_language_pack-extension/version"
 
-Gem::Specification.new do |s|
-  s.name        = "radiant-german_language_pack-extension"
-  s.version     = '1.0.2'
-  s.license     = 'MIT'
-  s.platform    = Gem::Platform::RUBY
-  s.authors     = ["Radiant CMS Dev Team"]
-  s.email       = ["radiant@radiantcms.org"]
-  s.homepage    = "http://radiantcms.org/"
-  s.summary     = %q{German translation for Radiant CMS}
-  s.description = %q{Provides a German translation for the Radiant admin interface.}
+Gem::Specification.new do |spec|
+  spec.name        = "radiant-german_language_pack-extension"
+  spec.version     = RadiantGermanLanguagePackExtension::VERSION
+  spec.authors     = [ "Radiant CMS Dev Team", "Dean Satchell" ]
+  spec.homepage    = "https://github.com/dsatch/radiant-german_language_pack-extension"
+  spec.summary     = "German language pack for Radiant CMS."
+  spec.description = "Adds German translations to the Radiant CMS admin interface, on Rails 8."
+  spec.license     = "MIT"
 
-  ignores = if File.exist?('.gitignore')
-    File.read('.gitignore').split("\n").inject([]) {|a,p| a + Dir[p] }
-  else
-    []
+  spec.required_ruby_version = ">= 3.3"
+
+  spec.metadata["homepage_uri"]    = spec.homepage
+  spec.metadata["source_code_uri"] = spec.homepage
+
+  spec.files = Dir.chdir(File.expand_path(__dir__)) do
+    Dir["config/**/*", "lib/**/*", "LICENSE.md", "README.md"]
   end
-  
-  s.files         = Dir['**/*'] - ignores
-  # s.test_files    = Dir['test/**/*','spec/**/*','features/**/*'] - ignores
-  # s.executables   = Dir['bin/*'] - ignores
-  # s.require_paths = ["lib"]
 end
